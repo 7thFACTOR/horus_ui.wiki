@@ -26,4 +26,4 @@ Features:
 - Single header API
 - Simple functions API
 
-![](hui.png)
+[[https://github.com/7thFACTOR/repository/blob/master/hui.png|alt=HUI]]
